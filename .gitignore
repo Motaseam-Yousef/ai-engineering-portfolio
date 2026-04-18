@@ -206,4 +206,4 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 data/recommandation_system_data/*.csv
-!data/recommandation_system_data/final_movies.csv
+data/recommandation_system_data/final_movies.csv
